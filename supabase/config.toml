@@ -1,0 +1,2 @@
+[functions.process-order-deadlines]
+verify_jwt = false
